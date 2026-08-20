@@ -35,14 +35,14 @@ Key Features and Enhancements
 Installation Instructions
 ------------------
 
-The installation instructions for this package are similar to those of ccber. You will need `devtools` in order to install this package from the Github Repo.
+The installation instructions for this package are similar to those of ccber. You will need `pak` in order to install this package from the Github Repo.
 
 ```{r, echo=TRUE, eval=FALSE}
-install.packages('devtools', dependencies = TRUE)
+install.packages("pak")
 ```
 
 ```{r, echo=TRUE, eval=FALSE}
-devtools::install_github('chitram1/ecber')
+pak::pkg_install("chitram1/ecber")
 ```
 Now that the package has been installed, we need to load it in with the library() function.
 
